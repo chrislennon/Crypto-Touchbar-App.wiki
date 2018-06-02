@@ -1,0 +1,1 @@
+Information on how to add a custom crypto coin goes here.
