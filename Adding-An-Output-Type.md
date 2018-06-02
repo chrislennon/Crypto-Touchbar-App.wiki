@@ -1,0 +1,1 @@
+Information on how to add a new output type goes here.
