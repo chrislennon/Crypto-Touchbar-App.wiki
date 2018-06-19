@@ -1,6 +1,6 @@
 Adding a new output type is done by modifying the python template. The file is `/templates/crypto_price.py`.
 
-In this file there is a if, elif conditional chain approximately (line 42)[https://github.com/chrislennon/Crypto-Touchbar-App/blob/master/templates/crypto_price.py#L42]
+In this file there is a if, elif conditional chain approximately [line 42](https://github.com/chrislennon/Crypto-Touchbar-App/blob/master/templates/crypto_price.py#L42)
 
 The condition checks e.g. `elif (output_type is "simple"):` refer to selection options within `/index.html` the options are created within the `<div id="varianceoptions">` section and consist of a label field describing the option, and an input field.
 
