@@ -1,17 +1,17 @@
 Currently all coins delivered by cryptocompare's API are supported, however not all of these have icons associated with them - this is an unfortunate byproduct of the ever growing number of coins. 
-If there is no icon associated with a coin then a question mark will be used instead.
+If there is no icon associated with a coin then a [question mark](https://github.com/chrislennon/Crypto-Touchbar-App/blob/master/img/TODO.svg) will be used instead.
 
-There are three ways icons for coins can be added.
+There are 3 ways icons for coins can be added.
 
-# Manual override
+# 1 - Manual override
 Within BetterTouchTool you can add an icon to the widget - this is typically a PNG format. It will only apply to your widget on your machine.
 
-# Upstream Addition
+# 2 - Upstream Addition
 
 The vast majority of coin icons that are delivered from this project are the work of [AllienWorks](https://github.com/AllienWorks) and the contributors to [cryptocoins](https://github.com/AllienWorks/cryptocoins).
 Updates from this repository are not automatically populated, I keep a general eye on it, however if updates are required [create an issue](https://github.com/chrislennon/Crypto-Touchbar-App/issues)
 
-# Adding to this repository
+# 3 - Adding to this repository
 
 This method can be used for testing, ideally icons should be pushed to the [cryptocoins](https://github.com/AllienWorks/cryptocoins) repository too.
 
